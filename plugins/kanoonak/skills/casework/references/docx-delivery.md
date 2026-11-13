@@ -55,8 +55,8 @@ delivery commentary inside the ruling.
 - Arial 16 pt for all text, including complex-script font and size;
 - right-to-left and bidi paragraph/run behavior;
 - 1.5 line spacing, 0 points before, 8 points after, and no spacer paragraphs;
-- 1-inch (2.54 cm) margins on all four sides;
-- the opening title-block paragraphs — court, circuit, draft label, appeal
+- Use A4 paper (210 × 297 mm) in portrait orientation with 1-inch (2.54 cm) margins on all four sides. Let Word wrap text and paginate the ruling normally.
+- the opening title-block paragraphs — court, circuit, draft label, case
   identity, and hearing date — centered, wholly bold, underlined, and with no
   first-line indent;
 - the opening procedural paragraph, such as
@@ -82,12 +82,7 @@ intended to be bold, apply both ordinary bold and complex-script bold
 (`<w:b/>` and `<w:bCs/>`) together with `<w:rtl/>`. When it is intended not to
 be bold, explicitly disable both bold properties so bold is not inherited.
 
-Page size, orientation, line width, pagination, and other host-layout defaults
-remain unpinned. The selected exemplar and the ruling's actual structure
-identify the treatment of the remaining substantive and plain paragraphs and
-the exact substantive opening phrase; they do not override the fixed opening
-title-block and procedural roles. Do not create a fixed template, module bank,
-paragraph classifier, or formatting heuristic.
+Use the ruling’s actual structure to identify substantive and plain paragraphs and the exact opening phrase of each substantive paragraph. Any selected approved exemplars can guide those choices. Apply the fixed formatting above to the title block and opening procedural paragraph.
 
 ## Verify before delivery
 

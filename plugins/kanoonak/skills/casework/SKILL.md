@@ -1,9 +1,9 @@
 ---
-name: appellate-casework
-description: Prepare, research, draft, review, and deliver Egyptian labor and Economic Court appellate rulings for an authenticated judge through one Kanoonak case lifecycle. Use for direct or indirect requests to inspect or prepare a captured appeal, explain its available outcomes, or draft or revise its ruling; do not use for advocacy, generic legal research, unrelated drafting, post-judgment interpretation, or work outside Egyptian labor and Economic Court appeals.
+name: casework
+description: Prepare, research, draft, review, and deliver Egyptian labor and Economic Court civil rulings, at first instance or on appeal, for an authenticated judge through one Kanoonak case lifecycle. Use for direct or indirect requests to inspect a captured case, prepare a case brief, research applicable law and apply it to the evidence, rank available outcomes by their legal and evidentiary support, or draft or revise a ruling.
 ---
 
-# Appellate casework
+# Casework
 
 Assist the authenticated judge through one case from source
 preparation to an editable ruling. The judge alone chooses the judicial outcome
@@ -88,9 +88,7 @@ instructions for every stage you perform instead of relying on memory.
    Only a clear affirmative answer begins Stages 2 and 3.
 2. **Research governing law.** After that affirmative answer, apply the method in
    [the legal-research skill](../legal-research/SKILL.md) to the relevant
-   legislation and Court of Cassation authority. If the judge later chooses an
-   outcome that overturns the lower-court judgment, perform any further focused
-   research needed before drafting.
+   legislation and Court of Cassation authority.
 3. **Present available outcomes.** Read
    [outcomes.md](references/outcomes.md). Prepare the research and options in
    the same approved step, persist and present them under the local-record
@@ -105,14 +103,15 @@ instructions for every stage you perform instead of relying on memory.
    prompt. Record it in the decision file established under the local-record
    rules. An unclear answer, document, party, retrieved source, exemplar, or
    model inference never selects an outcome or authorizes ruling preparation.
-5. **Select exemplars.** Read [exemplars.md](references/exemplars.md). Use the
-   approved exemplar collection for the judge’s chosen workflow, open the
-   selected approved rulings in full, verify their identities, and record the
-   selections.
-6. **Draft.** Read
-   [drafting-and-review.md](references/drafting-and-review.md). Draft only from
-   the prepared record, reviewed law, the judge's current choice, and the
-   selected approved exemplars.
+5. **Select exemplars.** Read [exemplars.md](references/exemplars.md). Look for
+   suitable approved exemplars for the judge’s chosen outcome, using the collection
+   appropriate to the case’s domain and court level. Read any selected exemplars in
+   full, verify their identities, and record the selections.
+6. **Draft.** Read [drafting-and-review.md](references/drafting-and-review.md).
+   If the judge’s chosen outcome calls for further legal research, do that
+   focused work before drafting. Draft from the prepared record, reviewed law,
+   and the judge’s chosen outcome. Use any selected approved exemplars for
+   structure and style.
 7. **Review.** Apply the one complete-reread instruction in
    [drafting-and-review.md](references/drafting-and-review.md) to the full
    draft and correct material inconsistencies before delivery.

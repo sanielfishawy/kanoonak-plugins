@@ -48,20 +48,25 @@ Use this only for consequential uncertainty, not every imperfect page.
 
 ## Understand the case
 
-Begin with the appealed judgment. Identify every appeal and each ground of
-appeal, then review the material record needed to understand those grounds.
+For an appeal, begin with the appealed judgment. Identify every appeal and each
+ground of appeal, then review the material record needed to understand those
+grounds.
+
+For a first-instance case, identify what each party currently asks the court to
+decide and review the parts of the record relevant to those requests and the
+defenses.
+
 Maintain the case-brief file established under the local-record rules as a
 concise, source-anchored account of:
 
-- the appealed judgment and its material reasoning and disposition;
-- every appeal, party, request, defense, and material ground;
-- the evidence and procedural events material to those grounds;
+- the parties, their requests and defenses;
+- the relevant evidence and procedural events;
+- for an appeal, the appealed judgment and its material reasoning and
+  disposition, and every appeal and its grounds;
 - conflicts, unavailable material, and possible legal insufficiency, kept
   distinct; and
 - the issues that research or later judicial choice must address.
 
-Ensure the resulting ruling can account for every material ground. Keep the
-brief current as useful work is produced; do not wait for a separate readiness
-event or store a workflow-state record. Continue analysis supported by the
-available record and pause only a dependent step whose necessary source is
-missing or materially unclear.
+Update the brief as you work. If missing or unclear material prevents you from
+completing part of it, record the gap in the brief and continue with the parts
+the available record supports.

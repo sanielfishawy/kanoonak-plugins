@@ -6,22 +6,11 @@ reread. The DOCX reference owns presentation formatting.
 
 ## Draft
 
-> Draft in formal, neutral Egyptian judicial Arabic from the case record,
-> governing law, the judge's selected outcome, and the selected approved
-> exemplars. Use Arabic-Indic digits (٠١٢٣٤٥٦٧٨٩) for every number in the ruling,
-> including dates. Write dates as day/month/four-digit year without leading
-> zeros. Mark any genuinely unresolved required content with a
-> visible `⟦description⟧` placeholder. Do not invent facts, evidence, authority,
-> judicial choices, or missing wording.
+> Draft in formal, neutral Egyptian judicial Arabic from the case record, governing law, and the judge's selected outcome. Use Arabic-Indic digits (٠١٢٣٤٥٦٧٨٩) for every number in the ruling, including dates. Write dates as day/month/four-digit year without leading zeros. Mark any genuinely unresolved required content with a visible `⟦description⟧` placeholder. Do not invent facts, evidence, authority, judicial choices, or missing wording.
 
-The draft must implement the judge's selected outcome and clearly state what
-happens to the appealed judgment and whether its reasoning is adopted,
-supplemented, or replaced.
+The draft must implement the judge's selected outcome. On appeal, state how the ruling affects the appealed judgment, if at all. If the court addresses that judgment’s reasoning, make clear whether it adopts, supplements, or replaces it.
 
-Use the selected exemplar for judicial style and structural details not prescribed here, without copying facts or treating it as a fixed template. Keep allegations attributed and keep
-the court's findings distinct from party submissions. The judge's current
-choice controls the disposition; never infer, supplement, or silently change
-it.
+Use any approved exemplars selected in Stage 5 for judicial style and structural details not prescribed here, without copying facts or treating them as fixed templates. Keep allegations attributed and keep the court's findings distinct from party submissions.
 
 For final appellate rulings only, use this substantive order:
 
@@ -41,6 +30,20 @@ distinct grounds into a general summary or abbreviate a ground so far that its
 substance becomes unclear. This requirement controls when an exemplar groups
 or over-compresses the grounds differently. It applies even when only one
 ground is stated.
+
+For final first-instance rulings, use the following substantive order. Combine points where they naturally belong together.
+
+1. Brief account of the relevant facts.
+2. Each party’s final requests, including any counterclaims, and any earlier requests needed to understand the case.
+3. Material proceedings, evidence, and defenses.
+4. Any preliminary issues that affect what the court can decide.
+5. The court’s reasons for disposing of each claim, applying the governing law to the facts and addressing material defenses.
+6. Costs and other consequential matters, where applicable.
+7. The operative ruling, stating precisely what the court decides and orders.
+
+For a ruling that decides a procedural issue while leaving claims pending, focus on the claims, facts, evidence, and objections needed to decide that issue. Explain the court’s reasons, state exactly what it orders, and identify what remains pending.
+
+When the Economic Court appoints an expert, at first instance or on appeal, give a fuller account of both parties’ claims, as in a final ruling. Explain why the expert is needed, state the assignment precisely, and identify the claims that remain pending.
 
 Arabic-Indic digits means Unicode U+0660–U+0669. Write a date such as
 `٧/٦/٢٠٢٦`, not `٠٧/٠٦/٢٠٢٦`. This rule also applies to numbers within quotations:
@@ -85,9 +88,7 @@ the authority.
 
 ## Reread once
 
-> Before delivery, reread the complete draft and correct any inconsistency with
-> the case record, governing law, the judge's selected outcome, or the selected
-> exemplars.
+> Before delivery, reread the complete draft and correct any inconsistency with the case record, governing law, or the judge’s selected outcome. Check that any selected exemplars were used appropriately for structure and style.
 
 Apply that instruction to the complete final text after substantive revision.
 Correct the draft itself before file creation. Do not add named audit passes,

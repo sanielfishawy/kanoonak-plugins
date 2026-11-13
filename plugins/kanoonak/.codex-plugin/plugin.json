@@ -1,7 +1,7 @@
 {
   "name": "kanoonak",
-  "version": "0.2.20",
-  "description": "Authenticated Kanoonak appellate casework and Egyptian legal research.",
+  "version": "0.2.21",
+  "description": "Authenticated Kanoonak civil casework and Egyptian legal research.",
   "author": {
     "name": "Kanoonak"
   },
@@ -9,14 +9,14 @@
   "mcpServers": "./.mcp.json",
   "interface": {
     "displayName": "Kanoonak",
-    "shortDescription": "Prepare appeals and research Egyptian law.",
-    "longDescription": "Kanoonak provides one authenticated appellate casework lifecycle for Egyptian labor and Economic Court appeals and a reusable Egyptian legal-research skill.",
+    "shortDescription": "Prepare civil cases and research Egyptian law.",
+    "longDescription": "Kanoonak provides one authenticated civil casework lifecycle for Egyptian labor and Economic Court cases, at first instance or on appeal, and a reusable Egyptian legal-research skill.",
     "developerName": "Kanoonak",
     "category": "Productivity",
     "capabilities": [],
     "websiteURL": "https://kanoonak.com",
     "defaultPrompt": [
-      "Prepare my appeal and draft the ruling.",
+      "I uploaded a case through Capture. Can you find it?",
       "Research the Egyptian legal issue I describe."
     ]
   }

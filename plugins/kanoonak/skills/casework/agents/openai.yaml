@@ -1,0 +1,4 @@
+interface:
+  display_name: "Casework"
+  short_description: "Prepare Egyptian labor and Economic Court civil cases"
+  default_prompt: "Use $casework to find the case I uploaded through Capture."
