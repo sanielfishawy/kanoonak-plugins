@@ -6,7 +6,11 @@ facts, governing law, or the judicial choice.
 
 For labor appeals, call `get_exemplar_index` and read the complete returned summary index before selecting exemplars. Select the closest appropriate approved exemplar or exemplars for the material situation, chosen outcome, and useful drafting role. Use the relevant cautions when deciding whether and how to use an exemplar.
 
-For first-instance labor cases, if no suitable approved exemplar is available, explain the limitation and continue drafting from the prepared record, reviewed law, the judge’s chosen outcome, and the applicable drafting guidance.
+For first-instance labor cases, once the judge has decided what to order, use `find_labor_first_instance_exemplars` to search the matching category, such as “claim granted in part” or “appointment of an expert.” If the ruling makes separate decisions that fall into different categories, search each relevant category separately.
+
+Compare the returned summaries with the case and select the closest suitable approved exemplar or exemplars. For each selected exemplar, call `get_labor_first_instance_exemplar` with the ruling ID and collection ID returned by the search. Follow every `next_page` until `end=true` and verify that you have read the complete text of the correct ruling.
+
+If the tools or collection are unavailable, or no suitable approved exemplar is available, explain the limitation and continue drafting from the prepared record, reviewed law, the judge’s chosen outcome, and the applicable drafting guidance.
 
 For Economic Court cases, call `find_economic_exemplars` in one call per material
 decision with the actual proceeding stage, procedural matter and judge-chosen
