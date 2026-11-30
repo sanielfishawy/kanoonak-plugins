@@ -13,6 +13,14 @@ without activating the casework lifecycle, including its rule for a
 subscription-required tool result. Do not duplicate or replace that check
 here.
 
+## Inspect the source page
+
+When ambiguous wording could affect the analysis, page layout matters, or
+the user asks to see the source, use `get_source_page` with the cited chunk
+ID if the tool is available. Start with the whole page. If more detail is
+needed, request a tight crop around the relevant line or paragraph. If the
+image is unavailable or illegible, state what remains uncertain.
+
 ## Method
 
 1. Identify the legal questions that the request or prepared case actually
