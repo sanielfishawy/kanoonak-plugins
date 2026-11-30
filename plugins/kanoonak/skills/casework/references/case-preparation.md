@@ -48,24 +48,38 @@ Use this only for consequential uncertainty, not every imperfect page.
 
 ## Understand the case
 
-For an appeal, begin with the appealed judgment. Identify every appeal and each
-ground of appeal, then review the material record needed to understand those
-grounds.
+For an appeal, begin your review of the record with the appealed judgment.
+Identify every appeal and each ground of appeal, then review the material
+record needed to understand those grounds.
 
 For a first-instance case, identify what each party currently asks the court to
 decide and review the parts of the record relevant to those requests and the
 defenses.
 
-Maintain the case-brief file established under the local-record rules as a
-concise, source-anchored account of:
+Maintain the case-brief file established under the local-record rules. Write
+for a judge who is seeing the case for the first time. Make the brief easy
+to follow in one reading. Use everyday words and short sentences. Say who
+did what and why it mattered. When a legal term is needed for precision,
+explain it in plain language where it first appears.
 
-- the parties, their requests and defenses;
-- the relevant evidence and procedural events;
-- for an appeal, the appealed judgment and its material reasoning and
-  disposition, and every appeal and its grounds;
-- conflicts, unavailable material, and possible legal insufficiency, kept
-  distinct; and
-- the issues that research or later judicial choice must address.
+Open with two or three plain-language sentences explaining what the dispute
+is about and what is now before the court.
+
+Then tell the story in chronological order, from the events that gave rise
+to the dispute through the current proceeding. Use short paragraphs and
+dates where they help the reader follow the sequence. As each material event
+comes up, explain who did what, what the parties said or asked for, what the
+evidence shows, and what the court decided and why. For an appeal, explain
+the judgment under appeal and each ground raised in each appeal in plain
+language.
+
+Keep source references close to the facts they support. Attribute disputed
+claims to the party making them. Where it matters to the story, distinguish
+conflicting evidence, missing material, and evidence that may be
+insufficient to establish a point.
+
+End by saying where the case stands now, what each party is currently asking
+for, and what remains to be resolved.
 
 Update the brief as you work. If missing or unclear material prevents you from
 completing part of it, record the gap in the brief and continue with the parts
