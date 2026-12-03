@@ -1,6 +1,6 @@
 ---
 name: casework
-description: Prepare, research, draft, review, and deliver Egyptian labor and Economic Court civil rulings, at first instance or on appeal, for an authenticated judge through one Kanoonak case lifecycle. Use for direct or indirect requests to inspect a captured case, prepare a case brief, research applicable law and apply it to the evidence, rank available outcomes by their legal and evidentiary support, or draft or revise a ruling.
+description: Prepare, research, draft, review, and deliver Egyptian labor and Economic Court civil rulings, at first instance or on appeal, and Egyptian family affairs rulings on appeal, for an authenticated judge through one Kanoonak case lifecycle. Use for direct or indirect requests to inspect a captured case, prepare a case brief, research applicable law and apply it to the evidence, rank available outcomes by their legal and evidentiary support, or draft or revise a ruling.
 ---
 
 # Casework

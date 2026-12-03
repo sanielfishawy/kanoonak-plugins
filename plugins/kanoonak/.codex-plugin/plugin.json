@@ -1,6 +1,6 @@
 {
   "name": "kanoonak",
-  "version": "0.2.24",
+  "version": "0.2.25",
   "description": "Authenticated Kanoonak civil casework and Egyptian legal research.",
   "author": {
     "name": "Kanoonak"
@@ -10,7 +10,7 @@
   "interface": {
     "displayName": "Kanoonak",
     "shortDescription": "Prepare civil cases and research Egyptian law.",
-    "longDescription": "Kanoonak provides one authenticated civil casework lifecycle for Egyptian labor and Economic Court cases, at first instance or on appeal, and a reusable Egyptian legal-research skill.",
+    "longDescription": "Kanoonak provides one authenticated casework lifecycle for Egyptian labor cases and Economic Court civil cases at first instance and on appeal, plus family affairs cases on appeal. It also provides a reusable Egyptian legal-research skill.",
     "developerName": "Kanoonak",
     "category": "Productivity",
     "capabilities": [],

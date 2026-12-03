@@ -1,8 +1,8 @@
 # Kanoonak
 
-Kanoonak adds one authenticated civil casework lifecycle for Egyptian labor and Economic Court cases at first instance and on appeal and one independently usable Egyptian legal-research skill to your AI app. They use your own private Kanoonak account through the stable remote service at https://mcp.kanoonak.com/mcp.
+Kanoonak adds one authenticated casework lifecycle to your AI app for Egyptian labor cases and Economic Court civil cases at first instance and on appeal, plus family affairs cases on appeal. It also adds an independently usable Egyptian legal-research skill. Both use your own private Kanoonak account through the stable remote service at https://mcp.kanoonak.com/mcp.
 
-For Economic Court cases, Kanoonak looks for approved exemplars that fit the proceeding and the judge’s chosen outcome. If no suitable exemplar is available, drafting can continue using the case record, reviewed law, and the judge’s choice.
+Kanoonak looks for approved exemplars that fit the proceeding and the judge’s chosen outcome. If no suitable exemplar is available, drafting can continue using the case record, reviewed law, and the judge’s choice.
 
 ## Install
 
