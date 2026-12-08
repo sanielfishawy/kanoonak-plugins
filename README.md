@@ -4,6 +4,8 @@ Kanoonak adds one authenticated casework lifecycle to your AI app for Egyptian l
 
 Kanoonak looks for approved exemplars that fit the proceeding and the judge’s chosen outcome. If no suitable exemplar is available, drafting can continue using the case record, reviewed law, and the judge’s choice.
 
+To find books by author, ask “Which books by Sanhouri do you have?” You can also ask Kanoonak to search a topic within that author’s books. Kanoonak uses the verified author credits in its current collection and tells you which books it searched when coverage is partial.
+
 ## Install
 
 1. Open **Plugins**, choose **Add marketplace**, and enter `https://github.com/sanielfishawy/kanoonak-plugins` as **Source**.

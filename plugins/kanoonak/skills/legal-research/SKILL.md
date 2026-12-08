@@ -1,6 +1,6 @@
 ---
 name: legal-research
-description: Research Egyptian legislation and Court of Cassation authority through Kanoonak, either independently or for a case. Use for direct or indirect requests to find, read, assess, and cite governing legal sources.
+description: Research Egyptian legislation and Court of Cassation authority through Kanoonak, either independently or for a case. Use for direct or indirect requests to find, read, assess, and cite governing legal sources. Also use for requests to find books by a named author in Kanoonak or to limit research to that author’s books.
 ---
 
 # Egyptian legal research
@@ -12,6 +12,10 @@ Before the first Kanoonak tool call in a session, apply
 without activating the casework lifecycle, including its rule for a
 subscription-required tool result. Do not duplicate or replace that check
 here.
+
+## Find or search books by author
+
+Use `list_book_authors` when the user asks for an author’s books or wants research limited to them. Use the verified credits to answer the request. For author-limited research, use the returned book IDs to scope the search. Clarify the author when the ambiguity matters.
 
 ## Inspect the source page
 
